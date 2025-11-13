@@ -1,0 +1,5 @@
+{
+  "name": "Seating Plan System",
+  "description": "A comprehensive dashboard to create and manage events, arrange seating plans, handle guest lists, and oversee check-ins. Provides full CRUD functionality for events and related information.",
+  "requestFramePermissions": []
+}
